@@ -1,0 +1,12 @@
+[data-mobile-menu][hidden]{display:none !important;}
+[data-mobile-menu]{z-index:30;}
+[data-mobile-menu-toggle]{min-width:5.5rem;}
+[data-nav-link][data-current="true"]::after,[data-footer-link][data-current="true"]::after{transform:scaleX(1);transform-origin:left;}
+[data-footer-title]{display:block;max-width:100%;white-space:nowrap;}
+[data-faq-item]{transition:border-color 150ms ease,background-color 150ms ease;}
+[data-faq-answer]{display:grid;grid-template-rows:0fr;transition:grid-template-rows 200ms ease;}
+[data-faq-answer] > div{overflow:hidden;}
+[data-faq-item].is-open [data-faq-answer]{grid-template-rows:1fr;}
+[data-faq-icon]{transition:transform 200ms ease;}
+[data-faq-item].is-open [data-faq-icon]{transform:rotate(45deg);}
+@media (max-width: 767px){[data-footer-title]{white-space:normal;text-wrap:balance;}}
